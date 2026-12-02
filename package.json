@@ -1,0 +1,8 @@
+{
+  "name": "danlearningbot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "단러닝봇 - 내 강의자료로 시험범위 요약과 퀴즈를 만들어 주는 AI 챗봇",
+  "engines": { "node": ">=20" }
+}
